@@ -1,0 +1,10 @@
+{
+  "name": "movie-recommendation-system",
+  "version": "1.0.0",
+  "description": "CineSuggest - a simple content-based movie recommendation website (HTML, CSS, JavaScript).",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public"
+  },
+  "license": "MIT"
+}

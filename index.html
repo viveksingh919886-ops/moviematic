@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Recommendation System</title>
+  <meta name="description" content="CineSuggest - explore movies, filter by genre and rating, and discover similar titles.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🎬 CineSuggest</div>
+    <nav>
+      <a href="#movies">Movies</a>
+      <a href="#watchlist">My Watchlist</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL MOVIE GUIDE</p>
+      <h1>Find your next <span>favorite movie.</span></h1>
+      <p>Explore movies, filter by genre and rating, and discover similar titles.</p>
+      <a class="primary-button" href="#movies">Explore Movies</a>
+    </section>
+
+    <section id="movies" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MOVIE COLLECTION</p>
+          <h2>Browse Movies</h2>
+        </div>
+        <span id="movieCount" class="count"></span>
+      </div>
+
+      <div class="filters">
+        <input id="searchInput" type="search" placeholder="Search by movie title..." aria-label="Search movies">
+        <select id="genreFilter" aria-label="Filter by genre">
+          <option value="All">All Genres</option>
+        </select>
+        <select id="ratingFilter" aria-label="Filter by rating">
+          <option value="0">Any Rating</option>
+          <option value="7">7+ Rating</option>
+          <option value="8">8+ Rating</option>
+          <option value="9">9+ Rating</option>
+        </select>
+        <select id="sortFilter" aria-label="Sort movies">
+          <option value="default">Sort: Recommended</option>
+          <option value="rating">Highest Rating</option>
+          <option value="year">Newest First</option>
+          <option value="title">Title A-Z</option>
+        </select>
+      </div>
+
+      <div id="movieGrid" class="movie-grid"></div>
+      <p id="emptyMessage" class="empty-message hidden">No movies found. Try changing your search or filters.</p>
+    </section>
+
+    <section id="recommendations" class="section hidden">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BECAUSE YOU SELECTED</p>
+          <h2>Similar Movies</h2>
+          <p id="selectedMovieText" class="muted"></p>
+        </div>
+      </div>
+      <div id="recommendationGrid" class="movie-grid"></div>
+    </section>
+
+    <section id="watchlist" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SAVE FOR LATER</p>
+          <h2>My Watchlist</h2>
+        </div>
+        <span id="watchlistCount" class="count"></span>
+      </div>
+      <div id="watchlistGrid" class="movie-grid"></div>
+      <p id="watchlistEmpty" class="empty-message">Your watchlist is empty. Add a movie using the “+ Watchlist” button.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Movie Recommendation System · BCA Minor Project</p>
+    <p>Built with HTML, CSS and JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
